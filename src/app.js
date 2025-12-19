@@ -1,8 +1,8 @@
 import React from "react";
 import ReactDOM from "react-dom/client";
-
+import Navbar from "./component/Navbar";
 function App() {
-  return <h1>this is the first react code </h1>;
+  return <Navbar />;
 }
 
 const root = ReactDOM.createRoot(document.getElementById("root"));
